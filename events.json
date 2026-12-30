@@ -1,0 +1,42 @@
+{
+  "updatedAt": "2026-12-30T16:00:00+08:00",
+  "events": [
+    {
+      "id": "atlife-2027",
+      "name": "ATLife 2027 臺灣輔具暨長期照護大展",
+      "startDate": "2027-05-13",
+      "endDate": "2027-05-16",
+      "city": "台北市",
+      "venue": "台北南港展覽館一館 1 樓",
+      "organizer": "財團法人臺灣輔具暨長期照護基金會、展昭國際企業",
+      "categories": [
+        "輔具",
+        "長照",
+        "智慧照護",
+        "復健"
+      ],
+      "description": "聚焦個人醫療與行動輔具、居家生活輔具、無障礙環境、長照服務及照護科技。",
+      "url": "https://www.chanchao.com.tw/atlife/",
+      "sourceUrl": "https://www.chanchao.com.tw/atlife/visitor.asp"
+    },
+    {
+      "id": "medical-taiwan-2027",
+      "name": "MEDICAL TAIWAN 2027 台灣國際醫療暨健康照護展",
+      "startDate": "2027-07-08",
+      "endDate": "2027-07-10",
+      "city": "台北市",
+      "venue": "台北南港展覽館一館",
+      "organizer": "中華民國對外貿易發展協會（TAITRA）",
+      "categories": [
+        "醫療",
+        "長照",
+        "智慧照護",
+        "輔具",
+        "復健"
+      ],
+      "description": "涵蓋創新醫材、智慧醫療、全齡照護、智慧長照、輔具及復健醫療與行動輔助科技。",
+      "url": "https://www.medicaltaiwan.com.tw/zh-tw/menu/089055A5365EB33CD0636733C6861689/info.html",
+      "sourceUrl": "https://www.medicaltaiwan.com.tw/zh-tw/menu/089055A5365EB33CD0636733C6861689/info.html"
+    }
+  ]
+}

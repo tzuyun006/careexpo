@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="台灣醫療、輔具、長照與智慧照護展覽資訊"><title>CareExpo｜醫療・輔具・長照展覽</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><a class="brand" href="./"><span>✚</span><b>CareExpo<small>醫療・輔具・長照展覽平台</small></b></a><a href="#about">平台說明</a></header>
+<main>
+<section class="hero"><p class="eyebrow">TAIWAN HEALTHCARE & CARE EXHIBITIONS</p><h1>探索照護新知，<br>掌握展覽動態。</h1><p>搜尋台灣各地醫療、輔具、長照、復健與智慧照護相關展覽。</p><label class="search">⌕ <input id="search" type="search" placeholder="搜尋展覽名稱、地點或關鍵字"></label><small>展期與入場方式可能變動，請以主辦單位官方公告為準。</small></section>
+<section class="heading"><div><h2>展覽探索</h2><p id="count">正在載入資料…</p></div><label>排序<select id="sort"><option value="date">日期由近到遠</option><option value="name">展覽名稱</option></select></label></section>
+<nav class="filters"><button class="active" data-cat="全部">全部展覽</button><button data-cat="醫療">🏥 醫療</button><button data-cat="輔具">🦽 輔具</button><button data-cat="長照">🏡 長照</button><button data-cat="智慧照護">🤖 智慧照護</button><button data-cat="復健">🧑‍🦽 復健</button></nav>
+<div id="notice" class="notice" role="status">載入中…</div><section id="cards" class="cards" aria-live="polite"></section>
+<section id="about" class="about"><h2>關於 CareExpo</h2><p>CareExpo 彙整台灣各地醫療、輔具、長照及智慧照護相關展覽，提供展期、地點、分類與官方資訊入口。</p><div class="about-grid"><article><b>官方來源</b><span>展覽資訊連結至主辦單位網站。</span></article><article><b>定期更新</b><span>透過 GitHub Actions 定期檢查已登錄的官方來源。</span></article><article><b>資訊透明</b><span>顯示資料更新時間與來源。</span></article></div><p class="disclaimer">本平台為資訊整理與學習展示用途，並非展覽主辦單位。日期、地點、報名與入場規定請以官方最新公告為準。</p></section>
+</main><footer>CareExpo © <span id="year"></span></footer><script src="script.js"></script></body></html>
